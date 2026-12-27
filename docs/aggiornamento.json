@@ -1,7 +1,7 @@
 {
- "code": 19,
- "nome": "1.18",
- "novita": "Le voci sono cifrate sul telefono e la copia di sicurezza ha una password. L'assistente è gratis, senza chiavi. Nuovi social nell'elenco.",
+ "code": 20,
+ "nome": "1.19",
+ "novita": "Pronta per Android 16: schermo, tastiera e gesto indietro.",
  "file": "android.bin",
- "sha256": "a355367c11e7c0a31b566239791666a0704e658efce0e20989e49d0882831474"
+ "sha256": "6297e5a2f0df0f71ac7dcd3e9a5c4e590a862a05133bfa8d4ef0deeb8ee24f35"
 }
